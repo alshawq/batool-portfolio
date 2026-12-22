@@ -630,3 +630,17 @@ button { font: inherit; cursor: pointer; }
 .more-text p { font-size: 15px; line-height: 1.9; color: var(--text-2); margin: 0; }
 
 .block-sub { color: var(--text-2); margin: -8px 0 24px; font-size: 15px; }
+
+/* ===== حصص إلكترونية ===== */
+#lessons { margin-top: 56px; }
+.lessons-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.lesson { background: var(--white); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; }
+.lesson-cover { position: relative; display: block; padding: 0; border: 0; cursor: zoom-in; background: var(--cream); }
+.lesson-cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; transition: transform .4s; }
+.lesson-cover:hover img { transform: scale(1.03); }
+.lesson-cover .count { position: absolute; top: 12px; left: 12px; background: rgba(74, 29, 51, .85); color: var(--cream); font-size: 13px; padding: 4px 12px; border-radius: 999px; }
+.lesson-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 6px; }
+.lesson-meta { color: var(--olive); font-size: 14px; margin: 0; }
+.lesson-body h3 { margin: 0 0 10px; }
+.lesson-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 760px) { .lessons-grid { grid-template-columns: 1fr; } }
